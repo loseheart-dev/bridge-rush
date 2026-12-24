@@ -1,0 +1,622 @@
+{
+  "seed": 20261224,
+  "stepSeconds": 0.016666666666666666,
+  "enemies": {
+    "normal": {
+      "hp": 10,
+      "speed": 0.052
+    },
+    "fast": {
+      "hp": 6,
+      "speed": 0.16
+    },
+    "boss": {
+      "hp": 2650,
+      "speed": 0.05
+    }
+  },
+  "weapons": {
+    "pistol": {
+      "rate": 3,
+      "damage": 4
+    },
+    "smg": {
+      "rate": 8,
+      "damage": 2.5
+    },
+    "gatling": {
+      "rate": 15,
+      "damage": 2
+    },
+    "rocket": {
+      "rate": 1.5,
+      "damage": 14
+    },
+    "drone": {
+      "rate": 4,
+      "damage": 6
+    }
+  },
+  "rescueCount": 54,
+  "decisions": [
+    {
+      "at": 0,
+      "group": "waiting",
+      "rewards": [
+        "plus1",
+        "plus99"
+      ],
+      "lanes": [
+        -0.5,
+        0.5
+      ]
+    },
+    {
+      "at": 6,
+      "group": "supply",
+      "rewards": [
+        "rescue",
+        "smg"
+      ],
+      "lanes": [
+        -0.72,
+        0.72
+      ],
+      "hp": [
+        16,
+        78
+      ]
+    },
+    {
+      "at": 13,
+      "group": "upgrade",
+      "rewards": [
+        "rate",
+        "damage"
+      ],
+      "lanes": [
+        -0.5,
+        0.5
+      ]
+    },
+    {
+      "at": 21,
+      "group": "heavy",
+      "rewards": [
+        "gatling",
+        "rocket"
+      ],
+      "lanes": [
+        -0.72,
+        0.72
+      ]
+    },
+    {
+      "at": 26,
+      "group": "hazard",
+      "rewards": [
+        "toll",
+        "halve"
+      ],
+      "lanes": [
+        -0.5,
+        0.5
+      ]
+    },
+    {
+      "at": 32,
+      "group": "boss",
+      "rewards": [
+        "drone"
+      ],
+      "lanes": [
+        -0.5
+      ],
+      "hp": [
+        105
+      ]
+    }
+  ],
+  "waves": [
+    {
+      "at": 0,
+      "kind": "normal",
+      "count": 64,
+      "near": 0.55,
+      "far": 0.99
+    },
+    {
+      "at": 10,
+      "kind": "fast",
+      "count": 12,
+      "near": 0.84,
+      "far": 1
+    },
+    {
+      "at": 13,
+      "kind": "fast",
+      "count": 12,
+      "near": 0.78,
+      "far": 1
+    },
+    {
+      "at": 16.5,
+      "kind": "fast",
+      "count": 10,
+      "near": 0.56,
+      "far": 0.7
+    },
+    {
+      "at": 21,
+      "kind": "normal",
+      "count": 146,
+      "near": 0.49,
+      "far": 0.99
+    },
+    {
+      "at": 25,
+      "kind": "normal",
+      "count": 24,
+      "near": 0.9,
+      "far": 1
+    },
+    {
+      "at": 29,
+      "kind": "fast",
+      "count": 16,
+      "near": 0.86,
+      "far": 1
+    }
+  ],
+  "bossAt": 28,
+  "runs": {
+    "squad": {
+      "inputs": [
+        [
+          0,
+          "plus1"
+        ],
+        [
+          7,
+          "rescue"
+        ],
+        [
+          14,
+          "rate"
+        ],
+        [
+          22,
+          "gatling"
+        ],
+        [
+          27,
+          "halve"
+        ],
+        [
+          33,
+          "drone"
+        ]
+      ],
+      "time": 46.7,
+      "phase": "won",
+      "reason": "bossKilled",
+      "kills": 277,
+      "survivors": 20,
+      "bossHp": 0,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.516666666666666,
+      "rewards": {
+        "plus1": 0.35,
+        "rescue": 8.333333333333334,
+        "rate": 14.35,
+        "gatling": 22.35,
+        "drone": 33.85
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "halve",
+          "time": 27.349999999999998,
+          "amount": 20
+        }
+      ],
+      "shieldsUsed": 1,
+      "droneShots": 51
+    },
+    "squadFixed": {
+      "inputs": [
+        [
+          0,
+          "plus1"
+        ],
+        [
+          7,
+          "rescue"
+        ],
+        [
+          14,
+          "rate"
+        ],
+        [
+          22,
+          "gatling"
+        ],
+        [
+          27,
+          "toll"
+        ],
+        [
+          33,
+          "drone"
+        ]
+      ],
+      "time": 48,
+      "phase": "lost",
+      "reason": "breach",
+      "kills": 276,
+      "survivors": 15,
+      "bossHp": 343.5124252741679,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.516666666666666,
+      "rewards": {
+        "plus1": 0.35,
+        "rescue": 8.333333333333334,
+        "rate": 14.35,
+        "gatling": 22.35,
+        "drone": 32.6
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "toll",
+          "time": 27.349999999999998,
+          "amount": 25
+        }
+      ],
+      "shieldsUsed": 1,
+      "droneShots": 61
+    },
+    "army": {
+      "inputs": [
+        [
+          0,
+          "plus99"
+        ],
+        [
+          7,
+          "smg"
+        ],
+        [
+          14,
+          "damage"
+        ],
+        [
+          22,
+          "rocket"
+        ],
+        [
+          27,
+          "toll"
+        ],
+        [
+          33,
+          "drone"
+        ]
+      ],
+      "time": 47.233333333333334,
+      "phase": "won",
+      "reason": "bossKilled",
+      "kills": 278,
+      "survivors": 36,
+      "bossHp": 0,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.733333333333334,
+      "rewards": {
+        "plus99": 0.35,
+        "smg": 8,
+        "damage": 14.35,
+        "rocket": 22.35,
+        "drone": 32.56666666666666
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "damage",
+          "time": 14.35,
+          "amount": 25
+        },
+        {
+          "id": "toll",
+          "time": 27.349999999999998,
+          "amount": 25
+        }
+      ],
+      "shieldsUsed": 0,
+      "droneShots": 58
+    },
+    "armyHalved": {
+      "inputs": [
+        [
+          0,
+          "plus99"
+        ],
+        [
+          7,
+          "smg"
+        ],
+        [
+          14,
+          "damage"
+        ],
+        [
+          22,
+          "rocket"
+        ],
+        [
+          27,
+          "halve"
+        ],
+        [
+          33,
+          "drone"
+        ]
+      ],
+      "time": 48,
+      "phase": "lost",
+      "reason": "breach",
+      "kills": 274,
+      "survivors": 24,
+      "bossHp": 83.50005207248526,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.733333333333334,
+      "rewards": {
+        "plus99": 0.35,
+        "smg": 8,
+        "damage": 14.35,
+        "rocket": 22.35,
+        "drone": 33.9
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "damage",
+          "time": 14.35,
+          "amount": 25
+        },
+        {
+          "id": "halve",
+          "time": 27.349999999999998,
+          "amount": 31
+        }
+      ],
+      "shieldsUsed": 0,
+      "droneShots": 56
+    },
+    "drag": {
+      "inputs": [
+        [
+          0,
+          -0.5
+        ],
+        [
+          7,
+          -0.72
+        ],
+        [
+          14,
+          -0.5
+        ],
+        [
+          22,
+          -0.72
+        ],
+        [
+          27,
+          0.5
+        ],
+        [
+          33,
+          -0.5
+        ]
+      ],
+      "time": 46.7,
+      "phase": "won",
+      "reason": "bossKilled",
+      "kills": 277,
+      "survivors": 20,
+      "bossHp": 0,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.516666666666666,
+      "rewards": {
+        "plus1": 0.35,
+        "rescue": 8,
+        "rate": 14.35,
+        "gatling": 22.35,
+        "drone": 33.53333333333333
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "halve",
+          "time": 27.349999999999998,
+          "amount": 20
+        }
+      ],
+      "shieldsUsed": 1,
+      "droneShots": 52
+    },
+    "missed": {
+      "inputs": [
+        [
+          0,
+          "plus99"
+        ]
+      ],
+      "time": 36.18333333333333,
+      "phase": "lost",
+      "reason": "eliminated",
+      "kills": 179,
+      "survivors": 0,
+      "bossHp": 2650,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.733333333333334,
+      "rewards": {
+        "plus99": 0.35,
+        "damage": 17
+      },
+      "expired": {
+        "rescue": 10,
+        "smg": 10,
+        "gatling": 25,
+        "rocket": 25,
+        "drone": 36
+      },
+      "gateLosses": [
+        {
+          "id": "damage",
+          "time": 17,
+          "amount": 25
+        },
+        {
+          "id": "halve",
+          "time": 30,
+          "amount": 31
+        }
+      ],
+      "shieldsUsed": 0,
+      "droneShots": 0
+    },
+    "eliminated": {
+      "inputs": [
+        [
+          0,
+          "plus1"
+        ]
+      ],
+      "time": 13.5,
+      "phase": "lost",
+      "reason": "eliminated",
+      "kills": 20,
+      "survivors": 0,
+      "bossHp": null,
+      "peakEnemies": 69,
+      "waveClearedAt": null,
+      "rewards": {
+        "plus1": 0.35
+      },
+      "expired": {
+        "rescue": 10,
+        "smg": 10
+      },
+      "gateLosses": [],
+      "shieldsUsed": 0,
+      "droneShots": 0
+    },
+    "lateSupply": {
+      "inputs": [
+        [
+          0,
+          "plus99"
+        ],
+        [
+          9.2,
+          "smg"
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "time": 48,
+      "phase": "lost",
+      "reason": "breach",
+      "kills": 248,
+      "survivors": 9,
+      "bossHp": 2518,
+      "peakEnemies": 143,
+      "waveClearedAt": 18.666666666666668,
+      "rewards": {
+        "plus99": 0.35
+      },
+      "expired": {
+        "rescue": 10,
+        "smg": 10,
+        "rate": 17,
+        "damage": 17,
+        "gatling": 25,
+        "rocket": 25,
+        "drone": 36
+      },
+      "gateLosses": [
+        {
+          "id": "halve",
+          "time": 30,
+          "amount": 50
+        }
+      ],
+      "shieldsUsed": 0,
+      "droneShots": 0
+    },
+    "lastShot": {
+      "inputs": [
+        [
+          0,
+          "plus1"
+        ],
+        [
+          7,
+          "rescue"
+        ],
+        [
+          14,
+          "rate"
+        ],
+        [
+          22.016666666666666,
+          "gatling"
+        ],
+        [
+          27,
+          "halve"
+        ],
+        [
+          33,
+          "drone"
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          43.43333333333333,
+          0.8
+        ]
+      ],
+      "time": 48,
+      "phase": "won",
+      "reason": "bossKilled",
+      "kills": 277,
+      "survivors": 20,
+      "bossHp": 0,
+      "peakEnemies": 144,
+      "waveClearedAt": 20.516666666666666,
+      "rewards": {
+        "plus1": 0.35,
+        "rescue": 8.333333333333334,
+        "rate": 14.35,
+        "gatling": 22.366666666666667,
+        "drone": 33.86666666666667
+      },
+      "expired": {},
+      "gateLosses": [
+        {
+          "id": "halve",
+          "time": 27.349999999999998,
+          "amount": 20
+        }
+      ],
+      "shieldsUsed": 1,
+      "droneShots": 56
+    }
+  }
+}

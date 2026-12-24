@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env*
+.dy/
+verification/
+tests/controls/screenshots/
+dist/*
+!dist/index.html
+!dist/bridge-rush.zip
